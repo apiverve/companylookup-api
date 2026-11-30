@@ -29,7 +29,9 @@ paths:
           schema:
             type: string
           required: true
-          description: Stock ticker symbol (e.g. AAPL, MSFT, GOOGL)
+          description: >-
+            Stock ticker symbol (e.g. AAPL, MSFT, GOOGL). A secondary share
+            class such as GOOG resolves to its company
           example: AAPL
       responses:
         '200':
