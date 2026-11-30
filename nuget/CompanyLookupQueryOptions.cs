@@ -11,7 +11,7 @@ namespace APIVerve.API.CompanyLookup
     public class CompanyLookupQueryOptions
     {
         /// <summary>
-        /// Stock ticker symbol (e.g. AAPL, MSFT, GOOGL)
+        /// Stock ticker symbol (e.g. AAPL, MSFT, GOOGL). A secondary share class such as GOOG resolves to its company
         /// </summary>
         [JsonProperty("ticker")]
         public string Ticker { get; set; }
