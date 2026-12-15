@@ -30,7 +30,7 @@ class companylookupWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/companylookup';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"ticker":{"type":"string","required":true,"minLength":1,"maxLength":5}};
+        this.validationRules = {"ticker":{"type":"string","required":true,"minLength":1,"maxLength":20}};
     }
 
     /**
