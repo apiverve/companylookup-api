@@ -24,7 +24,7 @@ class ValidationError(CompanylookupAPIClientError):
 class CompanylookupAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "ticker": {"type": "string", "required": True, "minLength": 1, "maxLength": 5}
+        "ticker": {"type": "string", "required": True, "minLength": 1, "maxLength": 20}
     }
 
     # Format validation patterns
