@@ -67,7 +67,7 @@ namespace APIVerve.API.CompanyLookup
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "ticker", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 5 } }
+            { "ticker", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 20 } }
         };
 
         /// <summary>Format validation patterns</summary>
