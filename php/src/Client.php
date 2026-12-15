@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'ticker' => ['type' => 'string', 'required' => true, 'minLength' => 1, 'maxLength' => 5]
+        'ticker' => ['type' => 'string', 'required' => true, 'minLength' => 1, 'maxLength' => 20]
     ];
 
     /**
