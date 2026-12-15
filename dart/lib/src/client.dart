@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/companylookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [ticker] (required) - Stock ticker symbol (e.g. AAPL, MSFT, GOOGL). A secondary share class such as GOOG resolves to its company [minLength: 1, maxLength: 5]
+/// * [ticker] (required) - Stock ticker symbol (e.g. AAPL, MSFT, GOOGL). A secondary share class such as GOOG resolves to its company [minLength: 1, maxLength: 20]
 class CompanylookupClient {
   final String apiKey;
   final String baseUrl;
@@ -57,7 +57,7 @@ class CompanylookupClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'ticker': ValidationRule(type: 'string', required: true, minLength: 1, maxLength: 5),
+    'ticker': ValidationRule(type: 'string', required: true, minLength: 1, maxLength: 20),
   };
 
   CompanylookupClient(this.apiKey, {
